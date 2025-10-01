@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let numeros = [15, 8, 90, 75, 102, 6, 43];
+
+    let novoNumero = Number(prompt("Digite um novo número para adicionar à lista:"));
+    numeros.push(novoNumero);
+
+    let somaPares = 0;
+
+    for (let numero of numeros) {
+        if (numero % 2 === 0) {
+            somaPares += numero;
+        }
+    }
+
+    document.write("Soma dos números pares: " + somaPares);
+</script>

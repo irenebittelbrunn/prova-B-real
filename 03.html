@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let precos = [50.00, 15.50, 120.00, 80];
+
+    let desconto = Number(prompt("Digite o percentual de desconto (apenas número, ex: 10 para 10%):"));
+    let total = 0;
+
+    for (let preco of precos) {
+        if (preco > 60) {
+            total += preco - (preco * desconto / 100);
+        } else {
+            total += preco;
+        }
+    }
+
+    document.write("Valor final da compra: R$ " + total.toFixed(2));
+</script>

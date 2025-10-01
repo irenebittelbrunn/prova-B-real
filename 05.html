@@ -1,0 +1,16 @@
+<meta charset="UTF-8">
+<script>
+    let cidades = ["Recife", "Salvador", "Rio de Janeiro", "São Paulo", "Manaus"];
+
+    let letra = prompt("Digite uma letra para filtrar as cidades:");
+    let cidadesFiltradas = [];
+
+    for (let cidade of cidades) {
+        if (cidade[0].toUpperCase() === letra.toUpperCase()) {
+            cidadesFiltradas.push(cidade);
+        }
+    }
+
+    document.write("Cidades que começam com '" + letra + "': " + cidadesFiltradas);
+</script>
+

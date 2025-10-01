@@ -1,0 +1,17 @@
+<meta charset="UTF-8">
+<script>
+    let numeros = [33, 5, 88, 12, 91, 25];
+
+    let novoNumero = Number(prompt("Digite um novo número para adicionar ao array:"));
+    numeros.push(novoNumero);
+
+    let contadorImpares = 0;
+
+    for (let num of numeros) {
+        if (num % 2 !== 0) {
+            contadorImpares++;
+        }
+    }
+
+    document.write("Quantidade de números ímpares: " + contadorImpares);
+</script>

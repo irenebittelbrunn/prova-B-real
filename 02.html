@@ -1,0 +1,18 @@
+<meta charset="UTF-8">
+<script>
+    let nomes = ["Ana", "Carlos", "Beatriz", "Augusto", "Fernanda"];
+
+    let novoNome = prompt("Digite um novo nome para adicionar à lista:");
+    nomes.push(novoNome);
+
+    let contador = 0;
+
+    for (let nome of nomes) {
+        if (nome.length > 5) {
+            contador++;
+        }
+    }
+
+    document.write("Lista final: " + nomes + "<br>");
+    document.write("Quantidade de nomes com mais de 5 caracteres: " + contador);
+</script>
